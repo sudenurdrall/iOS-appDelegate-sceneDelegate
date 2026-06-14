@@ -1,0 +1,199 @@
+{
+  "" : {
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleVideoDemo-primary.dia",
+    "emit-module-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleVideoDemo-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleVideoDemo-primary-emit-module.dia",
+    "pch" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleVideoDemo-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleVideoDemo-primary.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/App/AppDelegate.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/App/AppStyle.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/AppStyle~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/App/SceneDelegate.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/SceneDelegate~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Countries/CountriesViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Countries/CountryDetailViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Discover/DestinationDetailViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Discover/DiscoverViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/DiscoverViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Favorites/FavoritesViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Lifecycle/LifecycleDemoViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/LifecycleDemoViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Models/Country.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Country~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Models/Destination.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/Destination~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Services/CountryService.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/CountryService~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Services/WikipediaService.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/WikipediaService~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Stores/FavoritesStore.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/FavoritesStore~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/BaseViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/BaseViewController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/ImageLoader.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/ImageLoader~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/RootTabBarController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/RootTabBarController~partial.swiftmodule"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/UIFont+Extensions.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.dia",
+    "index-unit-output-path" : "/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.o",
+    "llvm-bc" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.bc",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions.swiftdeps",
+    "swiftmodule" : "/Users/sude/Desktop/demo/DerivedDataCodex2/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphoneos/LifecycleVideoDemo.build/Objects-normal/arm64/UIFont+Extensions~partial.swiftmodule"
+  }
+}

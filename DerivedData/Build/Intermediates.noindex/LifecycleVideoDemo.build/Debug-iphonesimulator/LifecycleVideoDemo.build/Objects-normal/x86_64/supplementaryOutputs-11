@@ -1,0 +1,23 @@
+{
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Videos/VideoFeedCell.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedCell.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedCell.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedCell.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedCell.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedCell.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Videos/VideoFeedViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoFeedViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Videos/VideoItem.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoItem.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoItem.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoItem.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoItem.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/VideoItem.swiftdeps"
+  }
+}

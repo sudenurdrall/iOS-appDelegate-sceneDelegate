@@ -1,0 +1,23 @@
+{
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/BaseViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/BaseViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/BaseViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/BaseViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/BaseViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/BaseViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/CardView.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/CardView.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/CardView.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/CardView.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/CardView.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/CardView.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/UI/GradientView.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/GradientView.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/GradientView.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/GradientView.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/GradientView.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedData/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/GradientView.swiftdeps"
+  }
+}

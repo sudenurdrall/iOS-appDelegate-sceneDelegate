@@ -1,0 +1,30 @@
+{
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Logs/LogsViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/LogsViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/LogsViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/LogsViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/LogsViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/LogsViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Settings/SettingsViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/SettingsViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/SettingsViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/SettingsViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/SettingsViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/SettingsViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Today/TodayViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodayViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodayViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodayViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodayViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodayViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Todos/TodoItem.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodoItem.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodoItem.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodoItem.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodoItem.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataIOS/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/x86_64/TodoItem.swiftdeps"
+  }
+}

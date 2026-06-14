@@ -1,0 +1,23 @@
+{
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Countries/CountriesViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountriesViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Countries/CountryDetailViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/CountryDetailViewController.swiftdeps"
+  },
+  "/Users/sude/Desktop/demo/LifecycleVideoDemo/LifecycleVideoDemo/Sources/Features/Discover/DestinationDetailViewController.swift" : {
+    "const-values" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.swiftconstvalues",
+    "dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.d",
+    "diagnostics" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.dia",
+    "object" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.o",
+    "swift-dependencies" : "/Users/sude/Desktop/demo/DerivedDataCodex/Build/Intermediates.noindex/LifecycleVideoDemo.build/Debug-iphonesimulator/LifecycleVideoDemo.build/Objects-normal/arm64/DestinationDetailViewController.swiftdeps"
+  }
+}
